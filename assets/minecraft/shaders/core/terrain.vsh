@@ -380,6 +380,11 @@ void main() {
     vec3 block = round(unpackPosition(int(texelFetch(TerrainVertexBuffer, ssFaceTexel(face)).x)));
     vertexData.position[n] = block[n] + (c0[n] > 0.5 ? 1.0 : 0.0);
     vertexData.UV0 = ssTexCoord(face, quad, mode, vertexData.UV0);
+    // block/snowstorm_grass.json keeps the tinted grass top in the same plane, and the snow has to win
+    if (mode == SS_TOP_GRASS) {
+      pull = 1.0;
+      axis = 1;
+    }
   }
 
   vec3 pos = vertexData.position + (ChunkPosition - CameraBlockPos) + CameraOffset;

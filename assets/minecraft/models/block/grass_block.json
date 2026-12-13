@@ -1,1 +1,1 @@
-{"parent":"block/cube_bottom_top","textures":{"top":"block/snow","side":"block/grass_block_snow","bottom":"block/dirt"}}
+{"parent":"block/snowstorm_grass","textures":{"side":"block/grass_block_side_snow","overlay":"block/grass_block_side_overlay_snow","top":"block/grass_block_top","snow":"block/grass_block_top_snow","bottom":"block/dirt"}}
