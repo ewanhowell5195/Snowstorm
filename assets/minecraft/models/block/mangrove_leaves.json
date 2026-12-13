@@ -1,1 +1,1 @@
-{"parent":"block/leaves","textures":{"all":"block/mangrove_leaves_snow","bottom":"block/mangrove_leaves","snow":"block/snow"}}
+{"parent":"block/snowstorm_leaves","textures":{"side":"block/mangrove_leaves_snow","top":"block/mangrove_leaves_top","bottom":"block/mangrove_leaves","particle":"block/mangrove_leaves_particle"}}

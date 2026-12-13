@@ -1,1 +1,1 @@
-{"parent":"block/leaves","textures":{"all":"block/jungle_leaves_snow","bottom":"block/jungle_leaves","snow":"block/snow"}}
+{"parent":"block/snowstorm_leaves","textures":{"side":"block/jungle_leaves_snow","top":"block/jungle_leaves_top","bottom":"block/jungle_leaves","particle":"block/jungle_leaves_particle"}}

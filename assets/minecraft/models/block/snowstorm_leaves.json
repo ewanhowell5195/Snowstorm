@@ -1,0 +1,14 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "#bottom"
+  },
+  "elements": [
+    {"from": [0, 0, 0], "to": [16, 0, 16], "faces": {"down": {"uv": [0, 0, 16, 16], "texture": "#bottom", "cullface": "down"}}},
+    {"from": [0, 15.93, 0], "to": [16, 15.93, 16], "faces": {"up": {"uv": [0, 0, 16, 16], "texture": "#top", "cullface": "up"}}},
+    {"from": [0, 0, 0.04], "to": [16, 16, 0.04], "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "north"}}},
+    {"from": [0, 0, 15.96], "to": [16, 16, 15.96], "faces": {"south": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "south"}}},
+    {"from": [0.04, 0, 0], "to": [0.04, 16, 16], "faces": {"west": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "west"}}},
+    {"from": [15.96, 0, 0], "to": [15.96, 16, 16], "faces": {"east": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "east"}}}
+  ]
+}

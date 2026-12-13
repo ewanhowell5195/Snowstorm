@@ -1,1 +1,1 @@
-{"parent":"block/ctm_snow","textures":{"side":"block/nether_wart_block_snow","snow":"block/snow","bottom":"block/nether_wart_block"}}
+{"parent":"block/snowstorm_always","textures":{"side":"block/nether_wart_block_snow","top":"block/snow","bottom":"block/nether_wart_block"}}

@@ -1,1 +1,1 @@
-{"parent":"block/ctm_snow","textures":{"side":"block/pale_moss_block_snow","snow":"block/pale_moss_block_top","bottom":"block/pale_moss_block"}}
+{"parent":"block/snowstorm_sand","textures":{"side":"block/pale_moss_block_snow","top":"block/pale_moss_block_top","bottom":"block/pale_moss_block"}}

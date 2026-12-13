@@ -1,1 +1,1 @@
-{"parent":"block/leaves","textures":{"all":"block/dark_oak_leaves_snow","bottom":"block/dark_oak_leaves","snow":"block/snow"}}
+{"parent":"block/snowstorm_leaves","textures":{"side":"block/dark_oak_leaves_snow","top":"block/dark_oak_leaves_top","bottom":"block/dark_oak_leaves","particle":"block/dark_oak_leaves_particle"}}

@@ -1,1 +1,1 @@
-{"parent":"block/leaves","textures":{"all":"block/acacia_leaves_snow","bottom":"block/acacia_leaves","snow":"block/snow"}}
+{"parent":"block/snowstorm_leaves","textures":{"side":"block/acacia_leaves_snow","top":"block/acacia_leaves_top","bottom":"block/acacia_leaves","particle":"block/acacia_leaves_particle"}}
